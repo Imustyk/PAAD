@@ -36,3 +36,4 @@
 ## ▶️ Запуск ноутбуков
 
 Открой любой из .ipynb файлов в Jupyter Notebook / JupyterLab / VS Code.
+# PAAD
