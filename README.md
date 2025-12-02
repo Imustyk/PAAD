@@ -1,6 +1,6 @@
 # AI Developer Performance Analysis
 
-Этот проект состоит из трёх Jupyter Notebook файлов:
+Этот проект состоит из Jupyter Notebook файлов:
 
 ### eda.ipynb
 
@@ -33,7 +33,7 @@
 
     pip install -r requirements.txt
 
-## ▶️ Запуск ноутбуков
+## Запуск ноутбуков
 
 Открой любой из .ipynb файлов в Jupyter Notebook / JupyterLab / VS Code.
 # PAAD
